@@ -93,7 +93,7 @@ body {
 }
 
 .hero {
-  background-image: url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1600&q=80");
+  background-image: url("https://imgs.search.brave.com/pW5xA5XNvg0mvh_V9SFWsIWwo6TNC_9FcctROj0tZiw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMucGV4ZWxzLmNv/bS9waG90b3MvMTky/Mjg3MzEvcGV4ZWxz/LXBob3RvLTE5MjI4/NzMxL2ZyZWUtcGhv/dG8tb2Ytc3VuLWxp/ZmUtYnVpbGRpbmct/aW4tbW9udHJlYWwu/anBlZz9jcz10aW55/c3JnYiZkcHI9MSZ3/PTUwMA");
   background-size: cover;
   background-position: center;
   min-height: 410px;
