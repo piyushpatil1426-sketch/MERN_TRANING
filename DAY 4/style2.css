@@ -18,7 +18,7 @@ body {
 .container {
   width: 92%;
   max-width: 1200px;
-  margin: 0;
+  margin: 0 auto;
 }
 
 .site-header {
@@ -93,9 +93,10 @@ body {
 }
 
 .hero {
-  background-image: url("https://imgs.search.brave.com/pW5xA5XNvg0mvh_V9SFWsIWwo6TNC_9FcctROj0tZiw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMucGV4ZWxzLmNv/bS9waG90b3MvMTky/Mjg3MzEvcGV4ZWxz/LXBob3RvLTE5MjI4/NzMxL2ZyZWUtcGhv/dG8tb2Ytc3VuLWxp/ZmUtYnVpbGRpbmct/aW4tbW9udHJlYWwu/anBlZz9jcz10aW55/c3JnYiZkcHI9MSZ3/PTUwMA");
+  background-image:linear-gradient(rgba(15, 35, 60, 0.62), rgba(15, 35, 60, 0.62)),url("240_F_702485551_NB6ORLjvaUSKRFP0UuLTJXtmDRnZvdT0.jpg");
   background-size: cover;
   background-position: center;
+  background-repeat: no-repeat;
   min-height: 410px;
   display: flex;
   align-items: stretch;
@@ -103,11 +104,10 @@ body {
 
 .hero-overlay {
   width: 100%;
-  background: rgba(15, 35, 60, 0.62);
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 64px 1pxm;
+  padding: 64px 16px;
   text-align: center;
 }
 
@@ -292,6 +292,27 @@ body {
   padding: 0.9rem 1rem;
   font-size: 0.78rem;
   color: #cbd5e1;
+}
+
+.about-section {
+  background-color: #ffffff;
+  padding: 64px 0;
+}
+
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  color: #475569;
+}
+
+.about-content p + p {
+  margin-top: 12px;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  color: #f4c542;
 }
 
 @media (max-width: 768px) {

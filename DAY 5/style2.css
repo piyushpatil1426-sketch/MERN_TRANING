@@ -17,8 +17,8 @@ body {
 }
 
 .site-header {
-  background: #ffffff;
-  border-bottom: 1px solid #dddddd;
+  background: #173f5f;
+  border-bottom: 1px solid #173f5f;
 }
 
 .header-inner {
@@ -38,6 +38,7 @@ body {
 .brand-text {
   display: flex;
   flex-direction: column;
+  color: #fafafa;
 }
 
 .brand-name {
@@ -46,7 +47,7 @@ body {
 }
 
 .brand-tagline {
-  color: #666666;
+  color: #fafafa;
   font-size: 12px;
 }
 
@@ -61,7 +62,7 @@ body {
 }
 
 .nav-links a {
-  color: #333333;
+  color: #fafafa;
   text-decoration: none;
   padding: 8px 10px;
 }
@@ -75,6 +76,10 @@ body {
 .hero {
   min-height: 380px;
   background: #173f5f;
+  background-image: linear-gradient(rgba(23, 63, 95, 0.72), rgba(23, 63, 95, 0.72)), url('240_F_702485551_NB6ORLjvaUSKRFP0UuLTJXtmDRnZvdT0.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .hero-overlay {
