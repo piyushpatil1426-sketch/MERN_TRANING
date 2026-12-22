@@ -1,0 +1,104 @@
+* { box-sizing: border-box; }
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px;
+    background: #f4f7fc;
+    color: #20263a;
+    font-family: Arial, sans-serif;
+}
+
+.todo-card {
+    max-width: 770px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    background: white;
+}
+
+.app-title {
+    text-align: center;
+}
+
+.task-entry,
+.stats {
+    display: grid;
+    grid-template-columns: 1fr 176px;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.task-entry input,
+.add-button {
+    height: 50px;
+}
+
+.task-entry input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.add-button,
+.delete-all-button {
+    border: 0;
+    border-radius: 8px;
+    background: #635bdf;
+    color: white;
+}
+
+.stats {
+    grid-template-columns: 1fr 1fr;
+}
+
+.stat-card {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
+
+#taskList {
+    display: grid;
+    gap: 10px;
+    margin: 0 0 15px;
+    padding: 0;
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.task-name {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.delete-button {
+    border: 0;
+    border-radius: 6px;
+    background: #ec2222;
+    color: white;
+}
+
+.delete-all-button {
+    padding: 10px 16px;
+}
+
+@media (max-width: 650px) {
+    .task-entry,
+    .stats {
+        grid-template-columns: 1fr;
+    }
+}
+

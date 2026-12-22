@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="todo-card">
+        <h1 class="app-title">
+            <span>📝 To-Do List</span>
+        </h1>
+
+        <div class="task-entry">
+            <input id="taskInput" type="text" placeholder="Enter a task..." aria-label="Enter a task">
+            <button type="button" id="addTask" class="add-button">
+                <span aria-hidden="true">+</span> Add Task
+            </button>
+        </div>
+
+        <div class="stats">
+            <div class="stat-card total-card">
+                <span>📋 Total Tasks: <span id="totalTask">0</span></span>
+            </div>
+            <div class="stat-card completed-card">
+                <span>✅ Completed: <span id="completedTask">0</span></span>
+            </div>
+        </div>
+
+        <div class="task-list" aria-live="polite">
+            <ul id="taskList"></ul>
+        </div>
+
+        <!-- Optional: keep this if you want a "Delete All" button -->
+        <button type="button" id="deleteTask" class="delete-all-button">
+            Delete All
+        </button>
+    </main>
+    <script src="script2.js"></script>
+</body>
+</html>
