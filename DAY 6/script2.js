@@ -7,12 +7,10 @@ const taskInput = document.getElementById("taskInput");
 const addTaskButton = document.getElementById("addTask");
 const deleteAllButton = document.getElementById("deleteTask");
 const taskList = document.getElementById("taskList");
-
 function updateCounters() {
     totalTaskDisplay.textContent = totalTask;
     completedTaskDisplay.textContent = completedTask;
 }
-
 
 deleteAllButton.addEventListener("click", () => {
     taskList.innerHTML = "";
@@ -20,8 +18,6 @@ deleteAllButton.addEventListener("click", () => {
     completedTask = 0;
     updateCounters();
 });
-
-
 addTaskButton.addEventListener("click", () => {
     const text = taskInput.value.trim();
     if (text !== "") {
@@ -32,8 +28,6 @@ addTaskButton.addEventListener("click", () => {
         taskInput.focus();
     }
 });
-
-
 taskInput.addEventListener("keydown", (e) => {
     if (e.key === "Enter") {
         addTaskButton.click();
@@ -65,6 +59,7 @@ function displayTask(text) {
         }
         updateCounters();
     });
+
     const deleteBtn = li.querySelector(".delete-button");
     deleteBtn.addEventListener("click", () => {
         deleteTask(li, checkbox.checked);
